@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    AndroidManifest.xml
+    ───────────────────
+    This file tells Android:
+    • What permissions the app needs
+    • Which Activity is the entry point
+    • App name, icon, theme
+
+    For ElectraGuide, we only need internet (optional for future AI)
+    and the launcher activity pointing to MainActivity.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Internet permission: needed if you connect to real AI APIs later -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="ElectraGuide"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ElectraGuide"
+
+
+        android:windowSoftInputMode="adjustResize">
+
+        <!-- IMPORTANT: This makes status bar transparent so our
+             Compose UI can draw behind it (edge-to-edge) -->
+
+
+        <!-- MainActivity: the ONLY activity in the entire app -->
+        <!-- Compose handles all screen transitions internally -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="ElectraGuide"
+            android:theme="@style/Theme.ElectraGuide.NoActionBar"
+            android:windowSoftInputMode="adjustResize">
+
+            <!-- This makes MainActivity open when user taps the app icon -->
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

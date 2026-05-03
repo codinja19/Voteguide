@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    colors.xml
+    ──────────
+    XML color resources used by the Android system
+    (e.g., for status bar, splash background).
+    The actual app colors are defined in Kotlin (Color.kt).
+-->
+<resources>
+    <color name="electra_blue">#1565C0</color>
+    <color name="electra_blue_dark">#0D47A1</color>
+    <color name="electra_accent">#00ACC1</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

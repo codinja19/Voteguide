@@ -1,0 +1,32 @@
+# Project specific
+.gradle
+/build
+/app/build
+/captures
+
+# Android Studio / IntelliJ
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/gradle.xml
+.idea/assetWizardSettings.xml
+.idea/dictionary.xml
+.idea/libraries
+.idea/caches
+.idea/navEditor.xml
+*.iml
+.idea/modules.xml
+.idea/render.experimental.xml
+.idea/deploymentTargetDropDown.xml
+
+# Local properties
+local.properties
+
+# Secrets
+.aiexclude
+
+# Log files
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db

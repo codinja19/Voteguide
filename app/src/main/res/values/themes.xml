@@ -1,0 +1,34 @@
+<!--
+    themes.xml
+    ──────────
+    This is the XML theme applied to the Activity BEFORE
+    Jetpack Compose takes over the rendering.
+
+    Why needed?
+    → When the app first launches, Android shows the
+      Activity window using this XML theme while the
+      Compose UI is initializing. Without a proper theme,
+      you'd see an ugly white flash.
+
+    Theme.ElectraGuide.NoActionBar:
+    → Hides the XML ActionBar (we use Compose TopAppBar instead)
+    → Sets window background to our brand blue
+    → Makes it look seamless with our splash screen
+-->
+<resources>
+
+    <!-- Base application theme -->
+    <style name="Theme.ElectraGuide" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@color/electra_blue</item>
+        <item name="android:navigationBarColor">@android:color/white</item>
+    </style>
+
+    <!-- No ActionBar theme for MainActivity -->
+    <style name="Theme.ElectraGuide.NoActionBar" parent="Theme.ElectraGuide">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+        <!-- Blue background shows while Compose is loading (smooth launch) -->
+        <item name="android:windowBackground">@color/electra_blue</item>
+    </style>
+
+</resources>

@@ -1,0 +1,54 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer Glow / Halo -->
+    <path
+        android:pathData="M54,54m-40,0a40,40 0,1 1,80 0a40,40 0,1 1,-80 0"
+        android:strokeWidth="1">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="54"
+                android:centerY="54"
+                android:gradientRadius="40"
+                android:type="radial">
+                <item android:offset="0.7" android:color="#222563EB" />
+                <item android:offset="1.0" android:color="#002563EB" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Stylized Ballot Box -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,44h40v30h-40z" />
+    <path
+        android:fillColor="#2563EB"
+        android:pathData="M38,48h32v22h-32z" />
+
+    <!-- Ballot Slot -->
+    <path
+        android:fillColor="#1E40AF"
+        android:pathData="M46,42h16v3h-16z" />
+
+    <!-- Emerging Paper (Voting Slip) -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M48,30h12v15h-12z" />
+
+    <!-- Tick Mark on Paper -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M51,37l2,2l4,-4"
+        android:strokeWidth="1.5"
+        android:strokeColor="#FFFFFF" />
+
+    <!-- India Flag Colors Accent (Subtle line at bottom) -->
+    <path android:fillColor="#FF9933" android:pathData="M34,74h13.3v2h-13.3z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M47.3,74h13.4v2h-13.4z" />
+    <path android:fillColor="#138808" android:pathData="M60.7,74h13.3v2h-13.3z" />
+
+</vector>
